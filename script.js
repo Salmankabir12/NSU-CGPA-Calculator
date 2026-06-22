@@ -92,8 +92,6 @@ function calculateCGPA() {
   const rows = document.querySelectorAll('#courseTableBody tr');
   let totalGradePoints = 0;
   let totalCredits = 0;
-  let hasError = false;
-
   rows.forEach(row => {
     const creditInput = row.querySelector('.course-credit');
     const gradeSelect = row.querySelector('.course-grade');
