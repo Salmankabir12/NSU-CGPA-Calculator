@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://salmankabir12.github.io/NSU-CGPA-Calculator/sitemap.xml
